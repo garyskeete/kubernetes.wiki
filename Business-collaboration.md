@@ -1,0 +1,1 @@
+Welcome to the kubernetes wiki! In te future providing businesses with a full process of software production commercializations and eventually analytics which tell of the individual company progress in sales
