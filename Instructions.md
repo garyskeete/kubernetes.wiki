@@ -1,0 +1,2 @@
+Placed on this wiki page are the fundamentals for project initiatives and closings searching computer systems for matching wanted innovations inventions grants funding foundations and donations etcetera the collective data being put through detailed processes to designate funds for research and software release as well as building prototypes.
+The applications the partnerships the emails promising and Legal long binding for cash and dispersements being followed up by examining bank statements and validity and verification of communique.
